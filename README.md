@@ -9,4 +9,4 @@ A team web project built with HTML, CSS, and JavaScript.
 - Contact page
 
 ## How to view
-Open `home.html` in a browser.
+Open https://tyler-burke2.github.io/legend-of-zelda-portal/ in a browser.
