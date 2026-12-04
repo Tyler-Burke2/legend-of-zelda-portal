@@ -1,6 +1,6 @@
 # Legend of Zelda Portal
 
-A team web project built with HTML, CSS, and JavaScript.
+A web project built with HTML, CSS, and JavaScript.
 
 ## Features
 - Zelda-themed home page
